@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #1e1e2f;
+  color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 480px;
+}
+
+.form-tarefa {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.form-tarefa input,
+.form-tarefa textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background-color: #2a2a3d;
+  color: #fff;
+}
+
+.form-tarefa button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form-tarefa button:hover {
+  background-color: #43a047;
+}
+
+#lista-tarefas {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tarefa-card {
+  background-color: #2a2a3d;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.tarefa-info {
+  flex: 1;
+}
+
+.tarefa-titulo {
+  font-weight: bold;
+}
+
+.tarefa-data {
+  font-size: 0.75rem;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+/* Feedback visual quando a tarefa é concluída */
+.tarefa-card.concluida {
+  opacity: 0.5;
+}
+
+.tarefa-card.concluida .tarefa-titulo,
+.tarefa-card.concluida .tarefa-descricao {
+  text-decoration: line-through;
+}
